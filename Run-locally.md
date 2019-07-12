@@ -11,7 +11,7 @@ Required:
 ```
 git clone https://github.com/japare/japare
 cd japare
-(CGO_ENABLED=0 GOOS=linux)  go build .
+CGO_ENABLED=0 GOOS=linux go build .
 cd frontend
 ng build --prod --base-href localhost:8000
 cd ..
