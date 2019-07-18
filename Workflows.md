@@ -1,5 +1,6 @@
-Development
+Not all team members are experienced with git yet, so here is a short rundown of common workflows
 
+## New Branch
 ```
 git checkout -b feat/newfeature
 <make changes>
